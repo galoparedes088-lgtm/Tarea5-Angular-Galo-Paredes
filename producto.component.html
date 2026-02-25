@@ -1,0 +1,29 @@
+<div class="container">
+  <h2>CRUD de Productos - Clase 5</h2>
+  
+  <div class="form-registro">
+    <input [(ngModel)]="nuevo.nombre" placeholder="Nombre">
+    <input [(ngModel)]="nuevo.precio" type="number" placeholder="Precio">
+    <input [(ngModel)]="nuevo.stock" type="number" placeholder="Stock">
+    <button (click)="guardarProducto()">Insertar Registro</button>
+  </div>
+
+  <hr>
+
+  <table border="1">
+    <thead>
+      <tr>
+        <th>Nombre</th>
+        <th>Precio</th>
+        <th>Stock</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let p of misProductos">
+        <td>{{ p.nombre }}</td>
+        <td>{{ p.precio }}</td>
+        <td>{{ p.stock }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
